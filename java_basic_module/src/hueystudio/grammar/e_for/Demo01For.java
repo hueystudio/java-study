@@ -1,6 +1,6 @@
-package hueystudio.grammar;
+package hueystudio.grammar.e_for;
 
-public class e_for {
+public class Demo01For {
     public static void main(String[] args) {
         // 求 1 ～ 100 之间偶数总和
         int sum = 0;
